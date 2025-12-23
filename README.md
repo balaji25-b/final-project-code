@@ -80,4 +80,4 @@ NO additional packages required!
 
 ## **Demo**
 - **GitHub**: https://github.com/balaji25-b/final-project-code.git
-- **Netlify**: `https://majestic-toffee-7735d1.netlify.app/`
+- **Netlify**: https://majestic-toffee-7735d1.netlify.app/
